@@ -152,7 +152,7 @@ export default function App() {
         <div style={styles.card}>
           <div style={styles.imageContainer}>
             <img 
-              src="\image\download.jpeg"
+              src="/image/download.jpeg"
               alt="PAGAL" 
               style={styles.imgFile}
             />
